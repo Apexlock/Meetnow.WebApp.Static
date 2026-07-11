@@ -2,6 +2,7 @@
 
 import { Bell } from "lucide-react";
 import { useFeedQuery } from "@/features/feed/hooks/useFeedQuery";
+import { Logo } from "@/components/shared/Logo";
 import { HeroHeader } from "@/components/shared/HeroHeader";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { ThemeToggle } from "@/components/shared/ThemeToggle";
@@ -17,6 +18,7 @@ export default function FeedPage() {
 
   return (
     <>
+      <Logo className="px-6 pt-6 sm:px-8" />
       <HeroHeader
         title="Qué bueno verte, Martin"
         subtitle="Mirá lo que está pasando cerca tuyo."

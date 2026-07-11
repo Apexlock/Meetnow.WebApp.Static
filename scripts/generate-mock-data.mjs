@@ -1,4 +1,4 @@
-// Deterministic mock data generator for MeetNow (Milestone 1).
+// Deterministic mock data generator for join (Milestone 1).
 // Plain Node, no dependencies. Produces relational JSON under src/mock/.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";

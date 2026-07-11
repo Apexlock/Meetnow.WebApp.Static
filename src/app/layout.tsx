@@ -7,9 +7,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "MeetNow — Descubrí actividades, conocé tu comunidad",
+  title: "join — Descubrí actividades, conocé tu comunidad",
   description:
-    "MeetNow ayuda a las personas a encontrar experiencias reales con gente cerca tuyo a través de actividades compartidas.",
+    "join ayuda a las personas a encontrar experiencias reales con gente cerca tuyo a través de actividades compartidas.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
