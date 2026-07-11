@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "c-017",
+    "participantIds": [
+      "u-001",
+      "u-019"
+    ],
+    "activityId": "a-026",
+    "messages": [
+      {
+        "id": "msg-17-1",
+        "senderId": "u-019",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-10T12:30:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-17-2",
+        "senderId": "u-001",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-10T13:17:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-17-3",
+        "senderId": "u-019",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-10T14:35:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-17-4",
+        "senderId": "u-001",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-10T15:22:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-17-5",
+        "senderId": "u-019",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-10T16:15:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-17-6",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-10T16:22:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "¿Seguimos con lo de mañana?",
+    "lastMessageAt": "2026-07-10T16:22:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-016",
+    "participantIds": [
+      "u-001",
+      "u-018"
+    ],
+    "activityId": "a-019",
+    "messages": [
+      {
+        "id": "msg-16-1",
+        "senderId": "u-018",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-10T12:16:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-16-2",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-10T12:43:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-16-3",
+        "senderId": "u-018",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-10T12:47:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-16-4",
+        "senderId": "u-001",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-10T13:00:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Buena sesión hoy, gracias a todos.",
+    "lastMessageAt": "2026-07-10T13:00:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-018",
+    "participantIds": [
+      "u-001",
+      "u-020"
+    ],
+    "activityId": "a-040",
+    "messages": [
+      {
+        "id": "msg-18-1",
+        "senderId": "u-020",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T12:26:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-2",
+        "senderId": "u-001",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-09T13:11:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-3",
+        "senderId": "u-020",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-09T14:37:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-4",
+        "senderId": "u-001",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-09T15:22:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-5",
+        "senderId": "u-020",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-09T16:01:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-6",
+        "senderId": "u-001",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-09T16:45:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-7",
+        "senderId": "u-020",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-09T17:37:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-18-8",
+        "senderId": "u-001",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-09T18:39:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Sí, ¡nos vemos ahí!",
+    "lastMessageAt": "2026-07-09T18:39:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-003",
+    "participantIds": [
+      "u-001",
+      "u-005"
+    ],
+    "activityId": "a-021",
+    "messages": [
+      {
+        "id": "msg-3-1",
+        "senderId": "u-005",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T13:18:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-3-2",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-09T14:31:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-3-3",
+        "senderId": "u-005",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-09T15:44:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-3-4",
+        "senderId": "u-001",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-09T16:14:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-3-5",
+        "senderId": "u-005",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-09T17:16:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-3-6",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T18:38:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Con ganas del próximo.",
+    "lastMessageAt": "2026-07-09T18:38:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-008",
+    "participantIds": [
+      "u-001",
+      "u-010"
+    ],
+    "activityId": "a-043",
+    "messages": [
+      {
+        "id": "msg-8-1",
+        "senderId": "u-010",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-09T13:24:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-2",
+        "senderId": "u-001",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-09T14:29:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-3",
+        "senderId": "u-010",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-09T14:46:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-4",
+        "senderId": "u-001",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-09T15:45:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-5",
+        "senderId": "u-010",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T17:07:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-6",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T18:00:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-7",
+        "senderId": "u-010",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-09T18:13:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-8-8",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T18:28:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Con ganas del próximo.",
+    "lastMessageAt": "2026-07-09T18:28:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-004",
+    "participantIds": [
+      "u-001",
+      "u-006"
+    ],
+    "activityId": "a-031",
+    "messages": [
+      {
+        "id": "msg-4-1",
+        "senderId": "u-006",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-09T12:09:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-4-2",
+        "senderId": "u-001",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-09T13:17:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-4-3",
+        "senderId": "u-006",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-09T13:40:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-4-4",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-09T14:56:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Con ganas del próximo.",
+    "lastMessageAt": "2026-07-09T14:56:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-010",
+    "participantIds": [
+      "u-001",
+      "u-012"
+    ],
+    "activityId": "a-040",
+    "messages": [
+      {
+        "id": "msg-10-1",
+        "senderId": "u-012",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-08T13:15:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-2",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-08T13:39:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-3",
+        "senderId": "u-012",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-08T14:45:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-4",
+        "senderId": "u-001",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-08T14:47:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-5",
+        "senderId": "u-012",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-08T16:12:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-6",
+        "senderId": "u-001",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-08T17:31:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-10-7",
+        "senderId": "u-012",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-08T18:05:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Gracias por organizar esto, la pasé genial.",
+    "lastMessageAt": "2026-07-08T18:05:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-020",
+    "participantIds": [
+      "u-001",
+      "u-022"
+    ],
+    "activityId": "a-020",
+    "messages": [
+      {
+        "id": "msg-20-1",
+        "senderId": "u-022",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-08T12:14:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-2",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-08T13:41:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-3",
+        "senderId": "u-022",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-08T14:27:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-4",
+        "senderId": "u-001",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-08T15:33:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-5",
+        "senderId": "u-022",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-08T16:07:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-6",
+        "senderId": "u-001",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-08T16:22:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-20-7",
+        "senderId": "u-022",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-08T17:25:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Buena sesión hoy, gracias a todos.",
+    "lastMessageAt": "2026-07-08T17:25:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-013",
+    "participantIds": [
+      "u-001",
+      "u-015"
+    ],
+    "activityId": "a-019",
+    "messages": [
+      {
+        "id": "msg-13-1",
+        "senderId": "u-015",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-08T12:37:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-13-2",
+        "senderId": "u-001",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-08T12:39:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-13-3",
+        "senderId": "u-015",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-08T13:31:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-13-4",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-08T14:44:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-13-5",
+        "senderId": "u-015",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-08T15:30:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-13-6",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-08T16:49:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Gracias por organizar esto, la pasé genial.",
+    "lastMessageAt": "2026-07-08T16:49:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-009",
+    "participantIds": [
+      "u-001",
+      "u-011"
+    ],
+    "activityId": "a-036",
+    "messages": [
+      {
+        "id": "msg-9-1",
+        "senderId": "u-011",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-07T12:12:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-2",
+        "senderId": "u-001",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-07T13:09:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-3",
+        "senderId": "u-011",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-07T13:21:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-4",
+        "senderId": "u-001",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-07T14:27:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-5",
+        "senderId": "u-011",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-07T15:18:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-6",
+        "senderId": "u-001",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-07T16:14:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-9-7",
+        "senderId": "u-011",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-07T17:37:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Sí, ¡nos vemos ahí!",
+    "lastMessageAt": "2026-07-07T17:37:00.000Z",
+    "unreadCount": 1
+  },
+  {
+    "id": "c-001",
+    "participantIds": [
+      "u-001",
+      "u-003"
+    ],
+    "activityId": "a-043",
+    "messages": [
+      {
+        "id": "msg-1-1",
+        "senderId": "u-003",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-07T13:27:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-1-2",
+        "senderId": "u-001",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-07T13:33:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-1-3",
+        "senderId": "u-003",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-07T13:42:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-1-4",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-07T14:12:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-1-5",
+        "senderId": "u-003",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-07T15:10:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-1-6",
+        "senderId": "u-001",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-07T16:22:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Buen partido hoy.",
+    "lastMessageAt": "2026-07-07T16:22:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-005",
+    "participantIds": [
+      "u-001",
+      "u-007"
+    ],
+    "activityId": "a-013",
+    "messages": [
+      {
+        "id": "msg-5-1",
+        "senderId": "u-007",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-07T12:15:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-5-2",
+        "senderId": "u-001",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-07T12:41:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-5-3",
+        "senderId": "u-007",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-07T13:57:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-5-4",
+        "senderId": "u-001",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-07T14:54:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-5-5",
+        "senderId": "u-007",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-07T16:22:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Gracias por organizar esto, la pasé genial.",
+    "lastMessageAt": "2026-07-07T16:22:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-007",
+    "participantIds": [
+      "u-001",
+      "u-009"
+    ],
+    "activityId": "a-001",
+    "messages": [
+      {
+        "id": "msg-7-1",
+        "senderId": "u-009",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-07T12:34:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-7-2",
+        "senderId": "u-001",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-07T12:49:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-7-3",
+        "senderId": "u-009",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-07T13:23:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-7-4",
+        "senderId": "u-001",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-07T14:35:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Perfecto, llevo el equipo extra.",
+    "lastMessageAt": "2026-07-07T14:35:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-006",
+    "participantIds": [
+      "u-001",
+      "u-008"
+    ],
+    "activityId": "a-044",
+    "messages": [
+      {
+        "id": "msg-6-1",
+        "senderId": "u-008",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-07T12:04:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-6-2",
+        "senderId": "u-001",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-07T12:46:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-6-3",
+        "senderId": "u-008",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-07T13:15:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-6-4",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-07T14:17:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Gracias por organizar esto, la pasé genial.",
+    "lastMessageAt": "2026-07-07T14:17:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-014",
+    "participantIds": [
+      "u-001",
+      "u-016"
+    ],
+    "activityId": "a-047",
+    "messages": [
+      {
+        "id": "msg-14-1",
+        "senderId": "u-016",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-07T12:10:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-14-2",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-07T12:47:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-14-3",
+        "senderId": "u-016",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-07T13:47:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Deberíamos repetir la semana que viene.",
+    "lastMessageAt": "2026-07-07T13:47:00.000Z",
+    "unreadCount": 1
+  },
+  {
+    "id": "c-015",
+    "participantIds": [
+      "u-001",
+      "u-017"
+    ],
+    "activityId": "a-034",
+    "messages": [
+      {
+        "id": "msg-15-1",
+        "senderId": "u-017",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-06T12:19:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-2",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-06T13:45:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-3",
+        "senderId": "u-017",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-06T14:40:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-4",
+        "senderId": "u-001",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-06T15:29:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-5",
+        "senderId": "u-017",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-06T16:28:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-6",
+        "senderId": "u-001",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-06T17:10:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-15-7",
+        "senderId": "u-017",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-06T17:44:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "Sí, ¡nos vemos ahí!",
+    "lastMessageAt": "2026-07-06T17:44:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-012",
+    "participantIds": [
+      "u-001",
+      "u-014"
+    ],
+    "activityId": "a-026",
+    "messages": [
+      {
+        "id": "msg-12-1",
+        "senderId": "u-014",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-06T13:23:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-2",
+        "senderId": "u-001",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-06T13:54:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-3",
+        "senderId": "u-014",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-06T14:13:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-4",
+        "senderId": "u-001",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-06T14:57:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-5",
+        "senderId": "u-014",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-06T15:10:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-6",
+        "senderId": "u-001",
+        "text": "Buen partido hoy.",
+        "timestamp": "2026-07-06T15:13:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-7",
+        "senderId": "u-014",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-06T15:35:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-12-8",
+        "senderId": "u-001",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-06T16:33:00.000Z",
+        "read": true
+      }
+    ],
+    "lastMessage": "¡Hola! ¿Seguimos con lo de siempre?",
+    "lastMessageAt": "2026-07-06T16:33:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-002",
+    "participantIds": [
+      "u-001",
+      "u-004"
+    ],
+    "activityId": "a-030",
+    "messages": [
+      {
+        "id": "msg-2-1",
+        "senderId": "u-004",
+        "text": "Llego como a las 7.",
+        "timestamp": "2026-07-05T13:25:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-2-2",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-05T14:29:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-2-3",
+        "senderId": "u-004",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-05T14:39:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-2-4",
+        "senderId": "u-001",
+        "text": "Deberíamos repetir la semana que viene.",
+        "timestamp": "2026-07-05T14:50:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Deberíamos repetir la semana que viene.",
+    "lastMessageAt": "2026-07-05T14:50:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-019",
+    "participantIds": [
+      "u-001",
+      "u-021"
+    ],
+    "activityId": "a-034",
+    "messages": [
+      {
+        "id": "msg-19-1",
+        "senderId": "u-021",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-04T13:18:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-19-2",
+        "senderId": "u-001",
+        "text": "¿Seguimos con lo de mañana?",
+        "timestamp": "2026-07-04T13:26:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-19-3",
+        "senderId": "u-021",
+        "text": "Sí, ¡nos vemos ahí!",
+        "timestamp": "2026-07-04T14:41:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-19-4",
+        "senderId": "u-001",
+        "text": "Con ganas del próximo.",
+        "timestamp": "2026-07-04T15:09:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-19-5",
+        "senderId": "u-021",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-04T16:13:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-19-6",
+        "senderId": "u-001",
+        "text": "Perfecto, llevo el equipo extra.",
+        "timestamp": "2026-07-04T16:20:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "Perfecto, llevo el equipo extra.",
+    "lastMessageAt": "2026-07-04T16:20:00.000Z",
+    "unreadCount": 0
+  },
+  {
+    "id": "c-011",
+    "participantIds": [
+      "u-001",
+      "u-013"
+    ],
+    "activityId": "a-032",
+    "messages": [
+      {
+        "id": "msg-11-1",
+        "senderId": "u-013",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-04T12:44:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-2",
+        "senderId": "u-001",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-04T13:25:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-3",
+        "senderId": "u-013",
+        "text": "Tranqui, te esperamos.",
+        "timestamp": "2026-07-04T13:41:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-4",
+        "senderId": "u-001",
+        "text": "Gracias por organizar esto, la pasé genial.",
+        "timestamp": "2026-07-04T14:08:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-5",
+        "senderId": "u-013",
+        "text": "Llego unos minutos tarde, ¡perdón!",
+        "timestamp": "2026-07-04T14:29:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-6",
+        "senderId": "u-001",
+        "text": "Buena sesión hoy, gracias a todos.",
+        "timestamp": "2026-07-04T15:38:00.000Z",
+        "read": true
+      },
+      {
+        "id": "msg-11-7",
+        "senderId": "u-013",
+        "text": "¡Hola! ¿Seguimos con lo de siempre?",
+        "timestamp": "2026-07-04T15:51:00.000Z",
+        "read": false
+      }
+    ],
+    "lastMessage": "¡Hola! ¿Seguimos con lo de siempre?",
+    "lastMessageAt": "2026-07-04T15:51:00.000Z",
+    "unreadCount": 1
+  }
+]

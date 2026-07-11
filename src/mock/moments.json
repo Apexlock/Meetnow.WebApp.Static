@@ -1,0 +1,556 @@
+[
+  {
+    "id": "m-001",
+    "activityId": "a-001",
+    "organizerId": "u-012",
+    "participantIds": [
+      "u-012",
+      "u-008",
+      "u-016",
+      "u-014",
+      "u-001",
+      "u-004"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1000&h=1200&fit=crop&q=80",
+    "caption": "El café de después lo hizo todavía mejor.",
+    "likes": 7,
+    "commentsCount": 17,
+    "date": "2026-07-07T12:00:00.000Z",
+    "neighborhood": "Palermo",
+    "tags": [
+      "Correr"
+    ]
+  },
+  {
+    "id": "m-002",
+    "activityId": "a-007",
+    "organizerId": "u-018",
+    "participantIds": [
+      "u-018",
+      "u-003",
+      "u-009"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Este grupo mejora cada semana.",
+    "likes": 24,
+    "commentsCount": 0,
+    "date": "2026-06-28T12:00:00.000Z",
+    "neighborhood": "Belgrano",
+    "tags": [
+      "Fotografía"
+    ]
+  },
+  {
+    "id": "m-003",
+    "activityId": "a-009",
+    "organizerId": "u-004",
+    "participantIds": [
+      "u-004",
+      "u-005",
+      "u-021",
+      "u-003",
+      "u-019",
+      "u-031"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Gran convocatoria esta mañana, ya estamos pensando en la próxima.",
+    "likes": 90,
+    "commentsCount": 16,
+    "date": "2026-06-26T12:00:00.000Z",
+    "neighborhood": "Recoleta",
+    "tags": [
+      "Senderismo"
+    ]
+  },
+  {
+    "id": "m-004",
+    "activityId": "a-011",
+    "organizerId": "u-029",
+    "participantIds": [
+      "u-029",
+      "u-010",
+      "u-022",
+      "u-011",
+      "u-016",
+      "u-019"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Gran convocatoria esta mañana, ya estamos pensando en la próxima.",
+    "likes": 82,
+    "commentsCount": 13,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Puerto Madero",
+    "tags": [
+      "Cocina"
+    ]
+  },
+  {
+    "id": "m-005",
+    "activityId": "a-012",
+    "organizerId": "u-011",
+    "participantIds": [
+      "u-011",
+      "u-034"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543269664-56d93c1b41a6?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 84,
+    "commentsCount": 9,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Vicente López",
+    "tags": [
+      "Intercambio de Idiomas"
+    ]
+  },
+  {
+    "id": "m-006",
+    "activityId": "a-015",
+    "organizerId": "u-013",
+    "participantIds": [
+      "u-013",
+      "u-028"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543807535-eeacfaf90d18?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Grupo chico, muy buena energía.",
+    "likes": 25,
+    "commentsCount": 14,
+    "date": "2026-06-28T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "tags": [
+      "Fútbol"
+    ]
+  },
+  {
+    "id": "m-007",
+    "activityId": "a-016",
+    "organizerId": "u-015",
+    "participantIds": [
+      "u-015",
+      "u-016",
+      "u-022",
+      "u-029",
+      "u-003",
+      "u-035"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Grupo chico, muy buena energía.",
+    "likes": 42,
+    "commentsCount": 3,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Puerto Madero",
+    "tags": [
+      "Cine"
+    ]
+  },
+  {
+    "id": "m-008",
+    "activityId": "a-017",
+    "organizerId": "u-013",
+    "participantIds": [
+      "u-013",
+      "u-029",
+      "u-028"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1541534741688-6078c6bfb87c?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 59,
+    "commentsCount": 14,
+    "date": "2026-07-07T12:00:00.000Z",
+    "neighborhood": "Colegiales",
+    "tags": [
+      "Café"
+    ]
+  },
+  {
+    "id": "m-009",
+    "activityId": "a-018",
+    "organizerId": "u-020",
+    "participantIds": [
+      "u-020",
+      "u-024",
+      "u-005"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 25,
+    "commentsCount": 5,
+    "date": "2026-06-29T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "tags": [
+      "Ajedrez"
+    ]
+  },
+  {
+    "id": "m-010",
+    "activityId": "a-019",
+    "organizerId": "u-001",
+    "participantIds": [
+      "u-001",
+      "u-027",
+      "u-011",
+      "u-030",
+      "u-010",
+      "u-013"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 67,
+    "commentsCount": 10,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Palermo",
+    "tags": [
+      "Fotografía"
+    ]
+  },
+  {
+    "id": "m-011",
+    "activityId": "a-021",
+    "organizerId": "u-024",
+    "participantIds": [
+      "u-024",
+      "u-035",
+      "u-008",
+      "u-006"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Uno más en la lista. Gracias a todos los que se sumaron.",
+    "likes": 14,
+    "commentsCount": 17,
+    "date": "2026-07-07T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "tags": [
+      "Senderismo"
+    ]
+  },
+  {
+    "id": "m-012",
+    "activityId": "a-023",
+    "organizerId": "u-006",
+    "participantIds": [
+      "u-006",
+      "u-028",
+      "u-032",
+      "u-011",
+      "u-024"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Uno más en la lista. Gracias a todos los que se sumaron.",
+    "likes": 11,
+    "commentsCount": 7,
+    "date": "2026-07-02T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "tags": [
+      "Cocina"
+    ]
+  },
+  {
+    "id": "m-013",
+    "activityId": "a-026",
+    "organizerId": "u-010",
+    "participantIds": [
+      "u-010",
+      "u-014",
+      "u-032",
+      "u-018",
+      "u-029",
+      "u-030"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543269664-56d93c1b41a6?w=1000&h=1200&fit=crop&q=80",
+    "caption": "El café de después lo hizo todavía mejor.",
+    "likes": 64,
+    "commentsCount": 15,
+    "date": "2026-07-03T12:00:00.000Z",
+    "neighborhood": "Recoleta",
+    "tags": [
+      "Pádel"
+    ]
+  },
+  {
+    "id": "m-014",
+    "activityId": "a-028",
+    "organizerId": "u-003",
+    "participantIds": [
+      "u-003",
+      "u-018",
+      "u-029",
+      "u-032",
+      "u-002",
+      "u-008"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543807535-eeacfaf90d18?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Uno más en la lista. Gracias a todos los que se sumaron.",
+    "likes": 56,
+    "commentsCount": 13,
+    "date": "2026-07-02T12:00:00.000Z",
+    "neighborhood": "Villa Crespo",
+    "tags": [
+      "Cine"
+    ]
+  },
+  {
+    "id": "m-015",
+    "activityId": "a-029",
+    "organizerId": "u-013",
+    "participantIds": [
+      "u-013",
+      "u-022",
+      "u-008",
+      "u-028",
+      "u-029",
+      "u-024"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 6,
+    "commentsCount": 9,
+    "date": "2026-06-24T12:00:00.000Z",
+    "neighborhood": "Palermo",
+    "tags": [
+      "Café"
+    ]
+  },
+  {
+    "id": "m-016",
+    "activityId": "a-034",
+    "organizerId": "u-014",
+    "participantIds": [
+      "u-014",
+      "u-006",
+      "u-026",
+      "u-010",
+      "u-009",
+      "u-029"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1541534741688-6078c6bfb87c?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 12,
+    "commentsCount": 9,
+    "date": "2026-07-01T12:00:00.000Z",
+    "neighborhood": "Recoleta",
+    "tags": [
+      "Gimnasio"
+    ]
+  },
+  {
+    "id": "m-017",
+    "activityId": "a-035",
+    "organizerId": "u-021",
+    "participantIds": [
+      "u-021",
+      "u-001",
+      "u-014",
+      "u-036",
+      "u-018",
+      "u-004"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Uno más en la lista. Gracias a todos los que se sumaron.",
+    "likes": 63,
+    "commentsCount": 16,
+    "date": "2026-06-25T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "tags": [
+      "Cocina"
+    ]
+  },
+  {
+    "id": "m-018",
+    "activityId": "a-036",
+    "organizerId": "u-020",
+    "participantIds": [
+      "u-020",
+      "u-018",
+      "u-029",
+      "u-019",
+      "u-015",
+      "u-024"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Gran convocatoria esta mañana, ya estamos pensando en la próxima.",
+    "likes": 69,
+    "commentsCount": 11,
+    "date": "2026-06-26T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "tags": [
+      "Intercambio de Idiomas"
+    ]
+  },
+  {
+    "id": "m-019",
+    "activityId": "a-037",
+    "organizerId": "u-009",
+    "participantIds": [
+      "u-009",
+      "u-030",
+      "u-010"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Gran convocatoria esta mañana, ya estamos pensando en la próxima.",
+    "likes": 53,
+    "commentsCount": 1,
+    "date": "2026-07-03T12:00:00.000Z",
+    "neighborhood": "Colegiales",
+    "tags": [
+      "Correr"
+    ]
+  },
+  {
+    "id": "m-020",
+    "activityId": "a-038",
+    "organizerId": "u-010",
+    "participantIds": [
+      "u-010",
+      "u-011",
+      "u-005",
+      "u-013",
+      "u-003",
+      "u-034"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Gran convocatoria esta mañana, ya estamos pensando en la próxima.",
+    "likes": 53,
+    "commentsCount": 1,
+    "date": "2026-06-26T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "tags": [
+      "Pádel"
+    ]
+  },
+  {
+    "id": "m-021",
+    "activityId": "a-039",
+    "organizerId": "u-003",
+    "participantIds": [
+      "u-003",
+      "u-022"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543269664-56d93c1b41a6?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Este grupo mejora cada semana.",
+    "likes": 34,
+    "commentsCount": 1,
+    "date": "2026-06-24T12:00:00.000Z",
+    "neighborhood": "Villa Crespo",
+    "tags": [
+      "Fútbol"
+    ]
+  },
+  {
+    "id": "m-022",
+    "activityId": "a-041",
+    "organizerId": "u-020",
+    "participantIds": [
+      "u-020",
+      "u-033",
+      "u-025",
+      "u-013",
+      "u-034",
+      "u-019"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1543807535-eeacfaf90d18?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Grupo chico, muy buena energía.",
+    "likes": 64,
+    "commentsCount": 4,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "tags": [
+      "Café"
+    ]
+  },
+  {
+    "id": "m-023",
+    "activityId": "a-042",
+    "organizerId": "u-007",
+    "participantIds": [
+      "u-007",
+      "u-002",
+      "u-017"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&h=1200&fit=crop&q=80",
+    "caption": "El café de después lo hizo todavía mejor.",
+    "likes": 86,
+    "commentsCount": 2,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "tags": [
+      "Ajedrez"
+    ]
+  },
+  {
+    "id": "m-024",
+    "activityId": "a-043",
+    "organizerId": "u-003",
+    "participantIds": [
+      "u-003",
+      "u-030",
+      "u-021",
+      "u-015",
+      "u-027"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1541534741688-6078c6bfb87c?w=1000&h=1200&fit=crop&q=80",
+    "caption": "El café de después lo hizo todavía mejor.",
+    "likes": 78,
+    "commentsCount": 1,
+    "date": "2026-07-06T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "tags": [
+      "Fotografía"
+    ]
+  },
+  {
+    "id": "m-025",
+    "activityId": "a-044",
+    "organizerId": "u-016",
+    "participantIds": [
+      "u-016",
+      "u-022",
+      "u-005"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Clima perfecto para esto. Nos vemos la próxima.",
+    "likes": 61,
+    "commentsCount": 0,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Palermo",
+    "tags": [
+      "Juegos de Mesa"
+    ]
+  },
+  {
+    "id": "m-026",
+    "activityId": "a-046",
+    "organizerId": "u-021",
+    "participantIds": [
+      "u-021",
+      "u-019",
+      "u-023",
+      "u-005"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1000&h=1200&fit=crop&q=80",
+    "caption": "Grupo chico, muy buena energía.",
+    "likes": 17,
+    "commentsCount": 0,
+    "date": "2026-06-30T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "tags": [
+      "Gimnasio"
+    ]
+  },
+  {
+    "id": "m-027",
+    "activityId": "a-048",
+    "organizerId": "u-013",
+    "participantIds": [
+      "u-013",
+      "u-001"
+    ],
+    "coverImage": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&h=1200&fit=crop&q=80",
+    "caption": "El café de después lo hizo todavía mejor.",
+    "likes": 34,
+    "commentsCount": 8,
+    "date": "2026-07-03T12:00:00.000Z",
+    "neighborhood": "Vicente López",
+    "tags": [
+      "Intercambio de Idiomas"
+    ]
+  }
+]

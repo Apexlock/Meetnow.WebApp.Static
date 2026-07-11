@@ -1,0 +1,344 @@
+[
+  {
+    "id": "b-001",
+    "name": "Palermo Padel Club",
+    "category": "Club Deportivo",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&h=600&fit=crop&q=80",
+    "description": "Un lugar preferido para conocer gente que comparte tus intereses.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.4",
+    "reviewsCount": 65,
+    "neighborhood": "Recoleta",
+    "distanceLabel": "A 900 m",
+    "followers": 3678,
+    "upcomingActivityIds": [
+      "a-006",
+      "a-024"
+    ],
+    "website": "https://www.palermopadelclub.com.ar"
+  },
+  {
+    "id": "b-002",
+    "name": "Nucha Coffee Roasters",
+    "category": "Cafetería",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.9",
+    "reviewsCount": 72,
+    "neighborhood": "Núñez",
+    "distanceLabel": "A 600 m",
+    "followers": 3763,
+    "upcomingActivityIds": [
+      "a-002",
+      "a-032"
+    ],
+    "website": "https://www.nuchacoffeeroasters.com.ar"
+  },
+  {
+    "id": "b-003",
+    "name": "Dado Board Game Bar",
+    "category": "Tienda de Juegos de Mesa",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1483721310020-03333e577078?w=1200&h=600&fit=crop&q=80",
+    "description": "Abierto a nuevos y habitués, todas las semanas.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.3",
+    "reviewsCount": 160,
+    "neighborhood": "Recoleta",
+    "distanceLabel": "A 3.5 km",
+    "followers": 2168,
+    "upcomingActivityIds": [
+      "a-040",
+      "a-047"
+    ],
+    "website": "https://www.dadoboardgamebar.com.ar"
+  },
+  {
+    "id": "b-004",
+    "name": "Fuerza Gym Belgrano",
+    "category": "Gimnasio",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.0",
+    "reviewsCount": 264,
+    "neighborhood": "Palermo",
+    "distanceLabel": "A 4 km",
+    "followers": 1297,
+    "upcomingActivityIds": [
+      "a-010",
+      "a-047"
+    ],
+    "website": "https://www.fuerzagymbelgrano.com.ar"
+  },
+  {
+    "id": "b-005",
+    "name": "Cine Recoleta",
+    "category": "Cine",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&h=600&fit=crop&q=80",
+    "description": "Un espacio abierto para que la comunidad entrene, juegue y se conecte.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.9",
+    "reviewsCount": 120,
+    "neighborhood": "Villa Crespo",
+    "distanceLabel": "Cerca tuyo",
+    "followers": 2089,
+    "upcomingActivityIds": [
+      "a-033",
+      "a-040"
+    ],
+    "website": "https://www.cinerecoleta.com.ar"
+  },
+  {
+    "id": "b-006",
+    "name": "Correr BA Running Club",
+    "category": "Club de Running",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.5",
+    "reviewsCount": 171,
+    "neighborhood": "Villa Crespo",
+    "distanceLabel": "A 2 km",
+    "followers": 3795,
+    "upcomingActivityIds": [
+      "a-022",
+      "a-003"
+    ],
+    "website": "https://www.correrbarunningclub.com.ar"
+  },
+  {
+    "id": "b-007",
+    "name": "Estudio Movimiento Dance",
+    "category": "Estudio de Baile",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&h=600&fit=crop&q=80",
+    "description": "Abierto a nuevos y habitués, todas las semanas.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.9",
+    "reviewsCount": 333,
+    "neighborhood": "Palermo",
+    "distanceLabel": "A 2 km",
+    "followers": 1069,
+    "upcomingActivityIds": [
+      "a-014",
+      "a-024"
+    ],
+    "website": "https://www.estudiomovimientodance.com.ar"
+  },
+  {
+    "id": "b-008",
+    "name": "Roca Climbing Gym",
+    "category": "Gimnasio de Escalada",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.5",
+    "reviewsCount": 248,
+    "neighborhood": "Belgrano",
+    "distanceLabel": "A 900 m",
+    "followers": 4125,
+    "upcomingActivityIds": [
+      "a-006",
+      "a-003"
+    ],
+    "website": "https://www.rocaclimbinggym.com.ar"
+  },
+  {
+    "id": "b-009",
+    "name": "Hub Caballito Coworking",
+    "category": "Coworking",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1483721310020-03333e577078?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.1",
+    "reviewsCount": 190,
+    "neighborhood": "Recoleta",
+    "distanceLabel": "A 1.2 km",
+    "followers": 2366,
+    "upcomingActivityIds": [
+      "a-014",
+      "a-002"
+    ],
+    "website": "https://www.hubcaballitocoworking.com.ar"
+  },
+  {
+    "id": "b-010",
+    "name": "Instituto Idiomas Norte",
+    "category": "Escuela de Idiomas",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1200&h=600&fit=crop&q=80",
+    "description": "Abierto a nuevos y habitués, todas las semanas.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.6",
+    "reviewsCount": 174,
+    "neighborhood": "Caballito",
+    "distanceLabel": "A 1.2 km",
+    "followers": 302,
+    "upcomingActivityIds": [
+      "a-020",
+      "a-002"
+    ],
+    "website": "https://www.institutoidiomasnorte.com.ar"
+  },
+  {
+    "id": "b-011",
+    "name": "Café Colegiales",
+    "category": "Cafetería",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.9",
+    "reviewsCount": 140,
+    "neighborhood": "Villa Crespo",
+    "distanceLabel": "A 3.5 km",
+    "followers": 2895,
+    "upcomingActivityIds": [
+      "a-045",
+      "a-024"
+    ],
+    "website": "https://www.cafcolegiales.com.ar"
+  },
+  {
+    "id": "b-012",
+    "name": "Club Nautico San Isidro",
+    "category": "Club Deportivo",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&h=600&fit=crop&q=80",
+    "description": "Un lugar preferido para conocer gente que comparte tus intereses.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.1",
+    "reviewsCount": 142,
+    "neighborhood": "Vicente López",
+    "distanceLabel": "A 2 km",
+    "followers": 2658,
+    "upcomingActivityIds": [
+      "a-033",
+      "a-014"
+    ],
+    "website": "https://www.clubnauticosanisidro.com.ar"
+  },
+  {
+    "id": "b-013",
+    "name": "Tablero Villa Crespo",
+    "category": "Tienda de Juegos de Mesa",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&h=600&fit=crop&q=80",
+    "description": "Un lugar preferido para conocer gente que comparte tus intereses.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.7",
+    "reviewsCount": 306,
+    "neighborhood": "Vicente López",
+    "distanceLabel": "A 4 km",
+    "followers": 3025,
+    "upcomingActivityIds": [
+      "a-024",
+      "a-002"
+    ],
+    "website": "https://www.tablerovillacrespo.com.ar"
+  },
+  {
+    "id": "b-014",
+    "name": "Vital Fit Studio",
+    "category": "Gimnasio",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=1200&h=600&fit=crop&q=80",
+    "description": "Un espacio abierto para que la comunidad entrene, juegue y se conecte.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "5.0",
+    "reviewsCount": 81,
+    "neighborhood": "Vicente López",
+    "distanceLabel": "A 4 km",
+    "followers": 1289,
+    "upcomingActivityIds": [
+      "a-008",
+      "a-003"
+    ],
+    "website": "https://www.vitalfitstudio.com.ar"
+  },
+  {
+    "id": "b-015",
+    "name": "Cine Belgrano",
+    "category": "Cine",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1483721310020-03333e577078?w=1200&h=600&fit=crop&q=80",
+    "description": "Un lugar preferido para conocer gente que comparte tus intereses.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "5.0",
+    "reviewsCount": 316,
+    "neighborhood": "Vicente López",
+    "distanceLabel": "Cerca tuyo",
+    "followers": 539,
+    "upcomingActivityIds": [
+      "a-006",
+      "a-045"
+    ],
+    "website": "https://www.cinebelgrano.com.ar"
+  },
+  {
+    "id": "b-016",
+    "name": "Puerto Madero Rowing Club",
+    "category": "Club Deportivo",
+    "logoUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1200&h=600&fit=crop&q=80",
+    "description": "Sumate regularmente a sesiones pensadas para todos los niveles.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.3",
+    "reviewsCount": 51,
+    "neighborhood": "Villa Crespo",
+    "distanceLabel": "A 3.5 km",
+    "followers": 3053,
+    "upcomingActivityIds": [
+      "a-032",
+      "a-040"
+    ],
+    "website": "https://www.puertomaderorowingclub.com.ar"
+  },
+  {
+    "id": "b-017",
+    "name": "Ritmo Dance Academy",
+    "category": "Estudio de Baile",
+    "logoUrl": "https://images.unsplash.com/photo-1567521464027-f127ff144326?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&h=600&fit=crop&q=80",
+    "description": "Abierto a nuevos y habitués, todas las semanas.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.9",
+    "reviewsCount": 231,
+    "neighborhood": "Saavedra",
+    "distanceLabel": "A 600 m",
+    "followers": 998,
+    "upcomingActivityIds": [
+      "a-020",
+      "a-022"
+    ],
+    "website": "https://www.ritmodanceacademy.com.ar"
+  },
+  {
+    "id": "b-018",
+    "name": "Origen Coffee Lab",
+    "category": "Cafetería",
+    "logoUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=200&h=200&fit=crop&q=80",
+    "coverUrl": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&h=600&fit=crop&q=80",
+    "description": "Un lugar preferido para conocer gente que comparte tus intereses.",
+    "openingHours": "Lun a Dom, 8:00 a 22:00",
+    "rating": "4.7",
+    "reviewsCount": 234,
+    "neighborhood": "Belgrano",
+    "distanceLabel": "A 3.5 km",
+    "followers": 3266,
+    "upcomingActivityIds": [
+      "a-030",
+      "a-047"
+    ],
+    "website": "https://www.origencoffeelab.com.ar"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "n-015",
+    "userId": "u-001",
+    "type": "activity_joined",
+    "title": "Federico se unió a tu actividad \"Café y Charla\".",
+    "actorUserId": "u-029",
+    "relatedActivityId": "a-017",
+    "timestamp": "2026-07-10T07:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "n-014",
+    "userId": "u-001",
+    "type": "invitation_accepted",
+    "title": "Agustina aceptó tu invitación a \"Fútbol Dominguero\".",
+    "actorUserId": "u-010",
+    "relatedActivityId": "a-003",
+    "timestamp": "2026-07-10T05:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "n-002",
+    "userId": "u-001",
+    "type": "activity_reminder",
+    "title": "\"Noche de Juegos de Mesa\" empieza en una hora.",
+    "actorUserId": "u-034",
+    "relatedActivityId": "a-044",
+    "timestamp": "2026-07-09T22:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "n-001",
+    "userId": "u-001",
+    "type": "activity_joined",
+    "title": "Federico se unió a tu actividad \"Noche de Dobles de Pádel\".",
+    "actorUserId": "u-029",
+    "relatedActivityId": "a-014",
+    "timestamp": "2026-07-09T16:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "n-030",
+    "userId": "u-001",
+    "type": "activity_reminder",
+    "title": "\"Sesión de Entrenamiento de Fuerza\" empieza en una hora.",
+    "actorUserId": "u-013",
+    "relatedActivityId": "a-010",
+    "timestamp": "2026-07-09T15:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "n-013",
+    "userId": "u-001",
+    "type": "moment_comment",
+    "title": "Nicolas comentó tu Momento.",
+    "actorUserId": "u-011",
+    "relatedActivityId": "a-005",
+    "timestamp": "2026-07-09T07:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-017",
+    "userId": "u-001",
+    "type": "message",
+    "title": "Mateo te envió un mensaje.",
+    "actorUserId": "u-005",
+    "relatedActivityId": "a-010",
+    "timestamp": "2026-07-09T07:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-029",
+    "userId": "u-001",
+    "type": "activity_joined",
+    "title": "Joaquin se unió a tu actividad \"Tarde de Ajedrez\".",
+    "actorUserId": "u-017",
+    "relatedActivityId": "a-006",
+    "timestamp": "2026-07-09T01:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-007",
+    "userId": "u-001",
+    "type": "invitation_accepted",
+    "title": "Emiliano aceptó tu invitación a \"Noche de Pastas Caseras\".",
+    "actorUserId": "u-027",
+    "relatedActivityId": "a-035",
+    "timestamp": "2026-07-09T00:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-004",
+    "userId": "u-001",
+    "type": "nearby_activity",
+    "title": "Nueva actividad \"Partido de Pádel\" cerca tuyo.",
+    "actorUserId": "u-008",
+    "relatedActivityId": "a-026",
+    "timestamp": "2026-07-08T23:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-028",
+    "userId": "u-001",
+    "type": "invitation_accepted",
+    "title": "Paula aceptó tu invitación a \"Noche de Dobles de Pádel\".",
+    "actorUserId": "u-028",
+    "relatedActivityId": "a-014",
+    "timestamp": "2026-07-08T21:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-005",
+    "userId": "u-001",
+    "type": "score_increase",
+    "title": "Tu Puntaje de Comunidad aumentó después de tu última actividad.",
+    "actorUserId": "u-021",
+    "relatedActivityId": "a-012",
+    "timestamp": "2026-07-08T20:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-011",
+    "userId": "u-001",
+    "type": "nearby_activity",
+    "title": "Nueva actividad \"Sesión de Entrenamiento de Fuerza\" cerca tuyo.",
+    "actorUserId": "u-032",
+    "relatedActivityId": "a-010",
+    "timestamp": "2026-07-08T18:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-009",
+    "userId": "u-001",
+    "type": "activity_reminder",
+    "title": "\"Noche de Pastas Caseras\" empieza en una hora.",
+    "actorUserId": "u-004",
+    "relatedActivityId": "a-035",
+    "timestamp": "2026-07-08T16:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-003",
+    "userId": "u-001",
+    "type": "message",
+    "title": "Emiliano te envió un mensaje.",
+    "actorUserId": "u-027",
+    "relatedActivityId": "a-045",
+    "timestamp": "2026-07-08T04:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-025",
+    "userId": "u-001",
+    "type": "nearby_activity",
+    "title": "Nueva actividad \"Senderismo de Fin de Semana\" cerca tuyo.",
+    "actorUserId": "u-009",
+    "relatedActivityId": "a-021",
+    "timestamp": "2026-07-08T04:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-024",
+    "userId": "u-001",
+    "type": "message",
+    "title": "Antonella te envió un mensaje.",
+    "actorUserId": "u-030",
+    "relatedActivityId": "a-015",
+    "timestamp": "2026-07-08T02:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-018",
+    "userId": "u-001",
+    "type": "nearby_activity",
+    "title": "Nueva actividad \"Fútbol Dominguero\" cerca tuyo.",
+    "actorUserId": "u-016",
+    "relatedActivityId": "a-003",
+    "timestamp": "2026-07-07T22:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-023",
+    "userId": "u-001",
+    "type": "activity_reminder",
+    "title": "\"Noche del Club de Ajedrez\" empieza en una hora.",
+    "actorUserId": "u-026",
+    "relatedActivityId": "a-018",
+    "timestamp": "2026-07-07T21:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-012",
+    "userId": "u-001",
+    "type": "score_increase",
+    "title": "Tu Puntaje de Comunidad aumentó después de tu última actividad.",
+    "actorUserId": "u-005",
+    "relatedActivityId": "a-010",
+    "timestamp": "2026-07-07T20:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-016",
+    "userId": "u-001",
+    "type": "activity_reminder",
+    "title": "\"Caminata Fotográfica\" empieza en una hora.",
+    "actorUserId": "u-024",
+    "relatedActivityId": "a-031",
+    "timestamp": "2026-07-07T19:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-026",
+    "userId": "u-001",
+    "type": "score_increase",
+    "title": "Tu Puntaje de Comunidad aumentó después de tu última actividad.",
+    "actorUserId": "u-030",
+    "relatedActivityId": "a-016",
+    "timestamp": "2026-07-07T11:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-021",
+    "userId": "u-001",
+    "type": "invitation_accepted",
+    "title": "Julieta aceptó tu invitación a \"Intercambio de Idiomas\".",
+    "actorUserId": "u-006",
+    "relatedActivityId": "a-048",
+    "timestamp": "2026-07-07T10:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-020",
+    "userId": "u-001",
+    "type": "moment_comment",
+    "title": "Bautista comentó tu Momento.",
+    "actorUserId": "u-019",
+    "relatedActivityId": "a-035",
+    "timestamp": "2026-07-07T09:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-019",
+    "userId": "u-001",
+    "type": "score_increase",
+    "title": "Tu Puntaje de Comunidad aumentó después de tu última actividad.",
+    "actorUserId": "u-025",
+    "relatedActivityId": "a-011",
+    "timestamp": "2026-07-07T05:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-010",
+    "userId": "u-001",
+    "type": "message",
+    "title": "Camila te envió un mensaje.",
+    "actorUserId": "u-008",
+    "relatedActivityId": "a-031",
+    "timestamp": "2026-07-06T19:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-022",
+    "userId": "u-001",
+    "type": "activity_joined",
+    "title": "Diego se unió a tu actividad \"Noche de Dobles de Pádel\".",
+    "actorUserId": "u-031",
+    "relatedActivityId": "a-014",
+    "timestamp": "2026-07-06T14:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-027",
+    "userId": "u-001",
+    "type": "moment_comment",
+    "title": "Lucas comentó tu Momento.",
+    "actorUserId": "u-002",
+    "relatedActivityId": "a-028",
+    "timestamp": "2026-07-06T14:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-006",
+    "userId": "u-001",
+    "type": "moment_comment",
+    "title": "Lucia comentó tu Momento.",
+    "actorUserId": "u-018",
+    "relatedActivityId": "a-025",
+    "timestamp": "2026-07-06T12:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "n-008",
+    "userId": "u-001",
+    "type": "activity_joined",
+    "title": "Martina se unió a tu actividad \"Partido de Cinco\".",
+    "actorUserId": "u-020",
+    "relatedActivityId": "a-015",
+    "timestamp": "2026-07-06T12:00:00.000Z",
+    "read": true
+  }
+]

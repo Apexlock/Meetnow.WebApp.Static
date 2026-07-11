@@ -1,0 +1,222 @@
+[
+  {
+    "id": "i-001",
+    "authorId": "u-036",
+    "category": "Tenis",
+    "title": "Busco compañero/a de tenis para este sábado.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-20T12:00:00.000Z",
+    "neighborhood": "Puerto Madero",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-20T12:00:00.000Z"
+  },
+  {
+    "id": "i-002",
+    "authorId": "u-031",
+    "category": "Senderismo",
+    "title": "¿Alguien se copa con una caminata este fin de semana?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-20T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "participantsNeeded": 4,
+    "expiresAt": "2026-07-20T12:00:00.000Z"
+  },
+  {
+    "id": "i-003",
+    "authorId": "u-031",
+    "category": "Ajedrez",
+    "title": "Quiero aprender ajedrez, busco jugadores pacientes.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-16T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-16T12:00:00.000Z"
+  },
+  {
+    "id": "i-004",
+    "authorId": "u-010",
+    "category": "Gimnasio",
+    "title": "Busco compañero/a fijo/a para entrenar.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-18T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-18T12:00:00.000Z"
+  },
+  {
+    "id": "i-005",
+    "authorId": "u-035",
+    "category": "Cine",
+    "title": "Busco compañía para ver los estrenos de esta semana.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-13T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "participantsNeeded": 3,
+    "expiresAt": "2026-07-13T12:00:00.000Z"
+  },
+  {
+    "id": "i-006",
+    "authorId": "u-005",
+    "category": "Café",
+    "title": "¿Un café después del laburo esta semana?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-17T12:00:00.000Z",
+    "neighborhood": "Colegiales",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-17T12:00:00.000Z"
+  },
+  {
+    "id": "i-007",
+    "authorId": "u-032",
+    "category": "Pádel",
+    "title": "Necesito un jugador más para un partido de pádel el jueves.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-11T12:00:00.000Z",
+    "neighborhood": "Caballito",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-11T12:00:00.000Z"
+  },
+  {
+    "id": "i-008",
+    "authorId": "u-033",
+    "category": "Juegos de Mesa",
+    "title": "Estoy armando un grupo fijo de juegos de mesa, busco miembros.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-20T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-20T12:00:00.000Z"
+  },
+  {
+    "id": "i-009",
+    "authorId": "u-005",
+    "category": "Correr",
+    "title": "Busco compañero/a para correr temprano a la mañana.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-14T12:00:00.000Z",
+    "neighborhood": "Vicente López",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-14T12:00:00.000Z"
+  },
+  {
+    "id": "i-010",
+    "authorId": "u-003",
+    "category": "Fotografía",
+    "title": "Estoy planeando una caminata fotográfica, ¿a alguien le interesa?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-15T12:00:00.000Z",
+    "neighborhood": "Colegiales",
+    "participantsNeeded": 2,
+    "expiresAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": "i-011",
+    "authorId": "u-016",
+    "category": "Tenis",
+    "title": "Busco compañero/a de tenis para este sábado.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-12T12:00:00.000Z",
+    "neighborhood": "Saavedra",
+    "participantsNeeded": 3,
+    "expiresAt": "2026-07-12T12:00:00.000Z"
+  },
+  {
+    "id": "i-012",
+    "authorId": "u-021",
+    "category": "Senderismo",
+    "title": "¿Alguien se copa con una caminata este fin de semana?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-15T12:00:00.000Z",
+    "neighborhood": "San Isidro",
+    "participantsNeeded": 2,
+    "expiresAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": "i-013",
+    "authorId": "u-008",
+    "category": "Ajedrez",
+    "title": "Quiero aprender ajedrez, busco jugadores pacientes.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-16T12:00:00.000Z",
+    "neighborhood": "Puerto Madero",
+    "participantsNeeded": 3,
+    "expiresAt": "2026-07-16T12:00:00.000Z"
+  },
+  {
+    "id": "i-014",
+    "authorId": "u-006",
+    "category": "Gimnasio",
+    "title": "Busco compañero/a fijo/a para entrenar.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-16T12:00:00.000Z",
+    "neighborhood": "Belgrano",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-16T12:00:00.000Z"
+  },
+  {
+    "id": "i-015",
+    "authorId": "u-012",
+    "category": "Cine",
+    "title": "Busco compañía para ver los estrenos de esta semana.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-15T12:00:00.000Z",
+    "neighborhood": "Recoleta",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": "i-016",
+    "authorId": "u-005",
+    "category": "Café",
+    "title": "¿Un café después del laburo esta semana?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-17T12:00:00.000Z",
+    "neighborhood": "Colegiales",
+    "participantsNeeded": 3,
+    "expiresAt": "2026-07-17T12:00:00.000Z"
+  },
+  {
+    "id": "i-017",
+    "authorId": "u-022",
+    "category": "Pádel",
+    "title": "Necesito un jugador más para un partido de pádel el jueves.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-12T12:00:00.000Z",
+    "neighborhood": "Puerto Madero",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-12T12:00:00.000Z"
+  },
+  {
+    "id": "i-018",
+    "authorId": "u-010",
+    "category": "Juegos de Mesa",
+    "title": "Estoy armando un grupo fijo de juegos de mesa, busco miembros.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-15T12:00:00.000Z",
+    "neighborhood": "Saavedra",
+    "participantsNeeded": 2,
+    "expiresAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": "i-019",
+    "authorId": "u-006",
+    "category": "Correr",
+    "title": "Busco compañero/a para correr temprano a la mañana.",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-20T12:00:00.000Z",
+    "neighborhood": "Recoleta",
+    "participantsNeeded": 2,
+    "expiresAt": "2026-07-20T12:00:00.000Z"
+  },
+  {
+    "id": "i-020",
+    "authorId": "u-035",
+    "category": "Fotografía",
+    "title": "Estoy planeando una caminata fotográfica, ¿a alguien le interesa?",
+    "description": "Con ganas de conocer gente nueva, buscando buena compañía y constancia.",
+    "preferredDate": "2026-07-12T12:00:00.000Z",
+    "neighborhood": "Núñez",
+    "participantsNeeded": 1,
+    "expiresAt": "2026-07-12T12:00:00.000Z"
+  }
+]
